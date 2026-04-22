@@ -36,7 +36,7 @@ amiquip = "0.4.0"
 
 
 bson = "0.13.0"
-mongodb = {version = "1.1.1", default-features = false, features = ["sync"]}
+mongodb = {version = "2.1.0", default-features = false, features = ["sync"]}
 
 redis-async = { version = "0.8", default-features = false, features = ["tokio10"] }
 actix-web-actors={ version = "4.0.0-beta.8", default-features = false }
@@ -55,7 +55,7 @@ chrono-tz= { version = "0.5.3", features = ["serde"] }
 chrono = { version = "0.4.19", features = ["serde"] }
 
 thiserror = "1.0"
-rand = "0.7"
+rand = "0.8"
 quadprog = "0.0.1"
 itertools = "0.10.3"
 
